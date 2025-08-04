@@ -16,17 +16,18 @@ export default function Home() {
         backgroundColor: 'rgba(0, 0, 0, 0.8)',
         backdropFilter: 'blur(8px)',
         borderRadius: '1rem',
-        padding: '3rem',
-        maxWidth: '600px',
+        padding: 'clamp(1.5rem, 5vw, 3rem)',
+        maxWidth: 'min(600px, 90vw)',
+        width: '90vw',
         textAlign: 'center',
         border: '1px solid rgba(255, 255, 255, 0.1)',
         zIndex: 20
       }}>
         <h1 style={{
           color: 'white',
-          fontSize: '2.5rem',
+          fontSize: 'clamp(1.5rem, 6vw, 2.5rem)',
           fontWeight: '700',
-          marginBottom: '1.5rem',
+          marginBottom: 'clamp(1rem, 3vw, 1.5rem)',
           fontFamily: 'monospace',
           lineHeight: '1.2'
         }}>
@@ -35,16 +36,16 @@ export default function Home() {
         </h1>
         <p style={{
           color: 'rgba(255, 255, 255, 0.9)',
-          fontSize: '1.25rem',
+          fontSize: 'clamp(1rem, 4vw, 1.25rem)',
           lineHeight: '1.6',
           fontFamily: 'monospace',
           margin: 0,
-          marginBottom: '2rem'
+          marginBottom: 'clamp(1.5rem, 4vw, 2rem)'
         }}>
           We turn live streams into instant, non-reconstructable data for AI — no storage, no hosting, no privacy headaches.
         </p>
         <div style={{ display: 'flex', justifyContent: 'center' }}>
-          <img src="/logo.svg" alt="Illusion Logo" style={{ width: '4rem', height: '4rem' }} />
+          <img src="/logo.svg" alt="Illusion Logo" style={{ width: 'clamp(3rem, 8vw, 4rem)', height: 'clamp(3rem, 8vw, 4rem)' }} />
         </div>
       </div>
     </main>
